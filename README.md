@@ -2,6 +2,7 @@
 <br>
 <p>Opus 24 Kbps VBR: http://69.113.244.134:5655 (WeatherUSA Icecast Mirror: https://radio-master.weatherusa.net/NWR/KWO35_2.ogg) (Domain Link: http://clearact.bbs.io:5655/)</p>
 <p>μ-law PCM 128 kbps: tcp://69.113.244.134:5650 (Domain Link: tcp://clearact.bbs.io:5650)</p>
+<p>Also listen to the Icecast stream on https://wxradio.us/</p>
 <br>
 <h2>Hardware:</h2>
 <p>Raspberry PI 4 Model B 2GB RAM</p>
